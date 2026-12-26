@@ -2353,3 +2353,5 @@ zmaticoo.com, 80549, DIRECT
 zmaticoo.com, 80598, DIRECT
 zmaticoo.com, 80685, DIRECT
 zoomd.com, 88478941, RESELLER
+yango-ads.com, 336884039, DIRECT
+yandex.com, 336884039, DIRECT
